@@ -247,9 +247,9 @@ namespace auCDtect_Frontend
             string file = Path.GetFileName(fileName);
 
             if (regExprOutput.IsMatch(processOutput))
-            {
-                string confidence = GetPercentOfConfidence(processOutput);
+            { 
                 string audioFormat = GetAudioFormat(processOutput);
+                string confidence = GetPercentOfConfidence(processOutput);
 
                 if (audioFormat == "CDDA")
                 {
