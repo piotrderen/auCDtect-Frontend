@@ -16,7 +16,7 @@ namespace auCDtect_Frontend
         private const string programName = "auCDtect-Frontend";
         private const string programVersion = "1.0";
         private const string auCDtectPath = "tools/" + auCDtect;
-        private static readonly string[] supportedExtensionFiles = { ".wav" };
+        private static readonly string[] supportedExtensionFiles = { ".wav" /*,".flac"*/ };
 
         public MainForm()
         {
