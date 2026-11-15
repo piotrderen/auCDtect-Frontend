@@ -8,7 +8,7 @@ using System.Threading;
 using System.Text.RegularExpressions;
 using System.Linq;
 
-namespace auCDtect_Frontend
+namespace auCDtectFrontend
 {
     public partial class MainForm : Form 
     {

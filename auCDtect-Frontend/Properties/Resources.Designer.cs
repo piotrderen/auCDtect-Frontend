@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace auCDtect_Frontend.Properties {
+namespace auCDtectFrontend.Properties {
     using System;
     
     

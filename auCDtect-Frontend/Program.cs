@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace auCDtect_Frontend
+namespace auCDtectFrontend
 {
     static class Program
     {

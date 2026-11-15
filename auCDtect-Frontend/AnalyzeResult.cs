@@ -1,6 +1,6 @@
 ﻿using System.Drawing;
 
-namespace auCDtect_Frontend
+namespace auCDtectFrontend
 {
     public abstract class AnalyzeResult
     {

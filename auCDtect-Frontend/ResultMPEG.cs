@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Drawing;
 
-namespace auCDtect_Frontend
+namespace auCDtectFrontend
 {
     public class ResultMPEG : AnalyzeResult
     {

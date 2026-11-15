@@ -1,5 +1,5 @@
 ﻿
-namespace auCDtect_Frontend
+namespace auCDtectFrontend
 {
     partial class MainForm
     {
