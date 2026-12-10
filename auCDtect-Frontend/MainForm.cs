@@ -13,7 +13,7 @@ namespace auCDtectFrontend
     public partial class MainForm : Form 
     {
         private const string auCDtect = "auCDtect.exe";
-        private const string programName = "auCDtect-Frontend";
+        private const string programName = "auCDtectFrontend";
         private const string programVersion = "1.0";
         private const string auCDtectPath = "tools/" + auCDtect;
         private static readonly string[] supportedExtensionFiles = { ".wav" /*,".flac"*/ };
